@@ -1,0 +1,17 @@
+{
+  "Product1":
+{
+"ProductName" : "Men Tshirt",
+  "Price" : "Rs. 400",
+  "Quantity" : "1",
+  "Total" : "Rs. 400"
+},
+  "SearchedProduct":
+  {
+    "ProductName" : "Men Tshirt",
+    "Price" : "Rs. 400",
+    "Quantity" : "1",
+    "Total" : "Rs. 400"
+  }
+
+}

@@ -1,0 +1,22 @@
+{
+  "TitleMale": "Mr",
+  "TitleFemale": "Mrs",
+  "SignUpName" : "TestAutomation",
+  "FirstName": "Kero",
+  "LastName": "King",
+  "CompanyName": "Test",
+  "Address": "Shobra",
+  "State": "Shobraa",
+  "City": "Shobra",
+  "ZipCode": "11311",
+  "MobileNo": "01283290335",
+  "Address2": "Shobra",
+  "Country": "Canada",
+  "SignUpPassword": "Kero0128@",
+  "Day": "18",
+  "Month": "2",
+  "Year": "1998",
+  "LoginEmail": "Kerolosmaged4_",
+  "LoginPassword": "Kero0128@",
+  "SignUpEmail": "Kerolosmaged4_"
+}
